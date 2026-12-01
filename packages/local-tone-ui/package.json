@@ -1,0 +1,39 @@
+{
+  "name": "local-tone-ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yves11923331/dsh-tone.git",
+    "directory": "packages/local-tone-ui"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "文体", "en": "Tone" },
+    "icon": "palette",
+    "contributes": {
+      "composer.actions": [
+        { "id": "open", "label": { "zh": "文体", "en": "Tone" }, "icon": "palette" }
+      ],
+      "panels": [
+        {
+          "id": "tone",
+          "title": { "zh": "文体", "en": "Tone" },
+          "icon": "palette",
+          "placement": ["chat.panel", "session.tab", "features"]
+        }
+      ]
+    }
+  }
+}

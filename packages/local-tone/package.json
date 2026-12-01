@@ -1,6 +1,6 @@
 {
   "name": "local-tone",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "文体注入：切换时与每 N 轮在上下文末尾注入文体指令，四种文体互斥切换，消除 AI 写作的鱼腥味",
   "type": "module",
   "main": "index.js",
